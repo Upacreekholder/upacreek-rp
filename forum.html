@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#111315" />
+  <meta name="description" content="Форум сообщества Upacreek RP" />
+  <title>Форум — Upacreek RP</title>
+  <link rel="icon" href="./public/Upacreek_logo.png" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="ambient"></div>
+  <header class="topbar">
+    <a class="brand" href="./index.html" aria-label="Upacreek RP — главная"><img src="./public/Upacreek_logo.png" alt="Upacreek" /><span>ROLE PLAY</span></a>
+    <nav><a class="active" href="./forum.html">Форум</a><a href="./index.html#about">О проекте</a><a href="./index.html#rules">Правила</a><a href="./index.html#start">Начать играть</a></nav>
+    <div class="account" id="account"><button class="login" id="loginBtn">Войти / зарегистрироваться <span>↗</span></button></div>
+    <button class="mobile-menu" id="menuBtn" aria-label="Меню">☰</button>
+  </header>
+  <main>
+    <section class="stats"><div><strong id="statTopics">—</strong><span>ОБСУЖДЕНИЙ</span></div><div><strong id="statMembers">—</strong><span>УЧАСТНИКОВ</span></div><div><strong>24/7</strong><span>МИР ОТКРЫТ</span></div><a href="./index.html#start" class="server-status"><i></i><span>СЕРВЕР<br /><b>СЛЕДИ ЗА НОВОСТЯМИ</b></span><span class="status-arrow">↗</span></a></section>
+    <section class="forum-layout" id="categories"><div class="section-heading"><div><div class="eyebrow">UPACREEK ROLEPLAY COMMUNITY</div><h2>Форум <span>Upacreek</span></h2></div><button class="create-topic" id="newTopicBtn">＋ Новая тема</button></div>
+      <div class="forum-columns"><div class="category-list" id="categoryList"></div><aside class="sidebar"><div class="side-card welcome"><div class="side-icon">✳</div><div class="eyebrow">РАДЫ ТЕБЯ ВИДЕТЬ</div><h3>Твой голос<br />имеет значение.</h3><p>Задавай вопросы, делись идеями и помогай создавать наше сообщество.</p><button class="side-join" id="sideJoin">Присоединиться <span>→</span></button></div><div class="side-card admin-card" id="adminEntry" hidden><div class="eyebrow">УПРАВЛЕНИЕ</div><h3>Панель администратора</h3><button class="side-join" id="adminBtn">Открыть панель <span>→</span></button></div></aside></div>
+    </section>
+  </main>
+  <footer><a class="footer-brand" href="./index.html">UPACREEK<span>.</span></a><span>© 2026 UPACREEK ROLE PLAY</span><span>СОЗДАНО ДЛЯ СООБЩЕСТВА</span></footer>
+  <dialog id="topicDialog"><form method="dialog" class="dialog-card" id="topicForm"><button class="dialog-close" aria-label="Закрыть">×</button><div class="eyebrow">НОВОЕ ОБСУЖДЕНИЕ</div><h2>Создать тему</h2><label>Раздел<select id="topicCategory"></select></label><label>Заголовок<input id="topicTitle" maxlength="100" required placeholder="О чём поговорим?" /></label><label>Сообщение<textarea id="topicBody" rows="5" required placeholder="Расскажи подробнее..."></textarea></label><button class="primary" type="submit">Опубликовать <span>→</span></button></form></dialog>
+  <dialog id="adminDialog"><div class="dialog-card admin-dialog"><button class="dialog-close" id="adminClose">×</button><div class="eyebrow">UPACREEK / CONTROL ROOM</div><h2>Панель управления</h2><div class="admin-tabs"><button class="tab active" data-tab="overview">Обзор</button><button class="tab" data-tab="admins">Администраторы</button><button class="tab" data-tab="content">Контент</button></div><div id="adminPanel"></div></div></dialog>
+  <div class="toast" id="toast" role="status"></div>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
