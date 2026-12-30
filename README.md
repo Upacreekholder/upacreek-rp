@@ -10,15 +10,9 @@ Firebase проект `upacreek-rp` уже создан. Google вход вкл�
 
 Начальный администратор: `gmeilkom2@gmail.com`. Первый вход пользователя Google автоматически создаёт учётную запись Firebase; после входа главный администратор может выдавать и отзывать права другим адресам через админ-панель.
 
-## Публикация на Firebase Hosting
-
-Проект настроен для Firebase Hosting (`firebase.json`, `.firebaserc`): из корня репозитория выполните `firebase deploy --only hosting --project upacreek-rp`. После первого запуска добавьте адрес `upacreek-rp.web.app` в Firebase Console → Authentication → Settings → Authorized domains. Этот адрес также нужно разрешить для Google-входа.
-
-Для автоматической публикации из GitHub Actions сначала настройте секрет Firebase service account в репозитории. Не добавляйте ключ аккаунта в файлы проекта.
-
 ## GitHub Pages
 
-Workflow `.github/workflows/deploy.yml` продолжает публиковать копию на GitHub Pages.
+Workflow `.github/workflows/deploy.yml` публикует сайт на GitHub Pages. Домен форума: `forum.upacreek.space` (записан в `CNAME`). В DNS панели домена `upacreek.space` добавьте запись `CNAME`: имя `forum`, значение `Upacreekholder.github.io`. После обновления DNS укажите домен в Settings → Pages репозитория и включите HTTPS.
 
 ## Изображения
 
